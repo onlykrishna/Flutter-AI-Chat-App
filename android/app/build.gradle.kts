@@ -16,7 +16,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.aeologic.adhoc.aiapp"
+    namespace = "com.aeologic.aidemo.aichatapp"
     compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
@@ -40,7 +40,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.aeologic.adhoc.aiapp"
+        applicationId = "com.aeologic.aidemo.aichatapp"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = 1

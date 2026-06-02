@@ -10,6 +10,7 @@ import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
 
+import 'firebase_options.dart';
 import 'app/core/services/analytics_service.dart';
 import 'app/core/services/api_provider_service.dart';
 import 'app/core/services/chat_history_service.dart';
@@ -31,7 +32,9 @@ void main() async {
   await dotenv.load(fileName: '.env');
 
   // 3. Initialize Firebase
-  await Firebase.initializeApp();
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
 
   // 4. Crashlytics error hooks
   FlutterError.onError =

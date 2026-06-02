@@ -17,7 +17,7 @@
 -keep class com.syncfusion.** { *; }
 
 # Keep model classes
--keep class com.aeologic.adhoc.aiapp.** { *; }
+-keep class com.aeologic.aidemo.aichatapp.** { *; }
 
 # Dart / Flutter obfuscation rules
 -keepattributes Signature

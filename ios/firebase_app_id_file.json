@@ -7,22 +7,22 @@
         "app_id": "1:1006344330597:android:48f79d98e1b9c11e5c958c",
         "file_output": "android/app/google-services.json"
       },
-      "com.aeologic.adhoc.aiapp": {
+      "com.aeologic.aidemo.aichatapp": {
         "app_id": "1:1006344330597:android:48f79d98e1b9c11e5c958c",
         "file_output": "android/app/google-services.json"
       }
     },
     "ios": {
       "default": {
-        "app_id": "1:1006344330597:ios:2e4212b011f8fbd55c958c",
+        "app_id": "1:1006344330597:ios:3497930574ee53ba5c958c",
         "file_output": "ios/Runner/GoogleService-Info.plist"
       },
       "Runner": {
-        "app_id": "1:1006344330597:ios:2e4212b011f8fbd55c958c",
+        "app_id": "1:1006344330597:ios:3497930574ee53ba5c958c",
         "file_output": "ios/Runner/GoogleService-Info.plist"
       },
-      "com.aeologic.adhoc.aiapp": {
-        "app_id": "1:1006344330597:ios:2e4212b011f8fbd55c958c",
+      "com.aeologic.aidemo.aichatapp": {
+        "app_id": "1:1006344330597:ios:3497930574ee53ba5c958c",
         "file_output": "ios/Runner/GoogleService-Info.plist"
       }
     }
